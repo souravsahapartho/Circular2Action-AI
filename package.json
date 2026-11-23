@@ -1,6 +1,7 @@
 {
   "name": "circular2action-ai",
   "private": true,
+  "author": "Vantyr (https://vantyr.sourav.com.bd/)",
   "version": "0.1.0",
   "packageManager": "pnpm@9.15.0",
   "engines": {

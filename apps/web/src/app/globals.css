@@ -3465,3 +3465,12 @@ body:not(.portal) main {
   gap: 4px;
   margin-bottom: 4px;
 }
+
+.footer-credit {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+.footer-credit a {
+  font-weight: 700;
+}

@@ -271,6 +271,26 @@ function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         <p className="footer-note">
           {dict.footer.note} {dict.footer.draft}
         </p>
+        <p className="footer-credit">
+          {dict.footer.credit
+            .replace('{year}', String(new Date().getFullYear()))
+            .split('{name}')
+            .flatMap((part, i) =>
+              i === 0
+                ? [part]
+                : [
+                    <a
+                      key="vantyr"
+                      href="https://vantyr.sourav.com.bd/"
+                      rel="noopener"
+                      target="_blank"
+                    >
+                      Vantyr
+                    </a>,
+                    part,
+                  ],
+            )}
+        </p>
       </div>
     </footer>
   );

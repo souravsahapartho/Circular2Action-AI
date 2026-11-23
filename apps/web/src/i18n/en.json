@@ -450,6 +450,7 @@
   },
   "footer": {
     "tagline": "Verified opportunities, clear eligibility, no missed deadlines.",
+    "credit": "Built by {name}, Dhaka, Bangladesh. © {year} All rights reserved.",
     "product": "Product",
     "company": "Company",
     "account": "Account",

@@ -24,6 +24,9 @@ export async function generateMetadata({
     description: d.meta.description,
     alternates: { languages: { bn: '/bn', en: '/en' } },
     icons: { icon: '/icon.svg' },
+    authors: [{ name: 'Vantyr', url: 'https://vantyr.sourav.com.bd/' }],
+    creator: 'Vantyr',
+    publisher: 'Vantyr',
   };
 }
 
